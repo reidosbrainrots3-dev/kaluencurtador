@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="pageTitle">🔗 Redirecionamento Seguro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔗</text></svg>">
+</head>
+<body>
+    <div class="redirect-container">
+        <div class="redirect-box">
+            <div class="redirect-header">
+                <h1 id="loginTitle">🔗 Link Protegido</h1>
+                <p>Digite a senha para acessar o conteúdo protegido</p>
+                <div class="security-notice">
+                    <small>🔒 O destino será revelado apenas após a autenticação</small>
+                </div>
+            </div>
+
+            <form id="loginForm" class="login-form">
+                <div class="form-group">
+                    <label for="passwordInput">Senha de Acesso</label>
+                    <input 
+                        type="password" 
+                        id="passwordInput" 
+                        name="password" 
+                        placeholder="Digite sua senha" 
+                        required
+                    >
+                    <div id="errorMessage" class="error-message" style="display: none;"></div>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    🔓 Obter Acesso
+                </button>
+            </form>
+
+            <div id="successMessage" class="success-message" style="display: none;">
+                <h3>✅ Acesso Liberado!</h3>
+                <p>Redirecionando para o destino...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

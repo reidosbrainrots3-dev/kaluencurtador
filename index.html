@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔗 Encurtador de URLs com Senha</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔗</text></svg>">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔗 Encurtador de URLs</h1>
+            <p>Proteja seus links com senha de forma segura e elegante</p>
+        </header>
+
+        <main>
+            <form id="configForm" class="main-form">
+                <div class="form-group">
+                    <label for="originalUrl">URL Original</label>
+                    <input 
+                        type="url" 
+                        id="originalUrl" 
+                        name="originalUrl" 
+                        placeholder="https://exemplo.com/pagina-muito-longa" 
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="pageTitle">Título Personalizado (opcional)</label>
+                    <input 
+                        type="text" 
+                        id="pageTitle" 
+                        name="pageTitle" 
+                        placeholder="Ex: Acesso ao Sistema"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Senha de Proteção</label>
+                    <input 
+                        type="password" 
+                        id="password" 
+                        name="password" 
+                        placeholder="Digite uma senha segura" 
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    🔗 Encurtar URL
+                </button>
+            </form>
+
+            <div id="result" class="result-section" style="display: none;">
+                <h3>✨ URL Encurtada Criada!</h3>
+                <p>Sua URL foi encurtada e protegida com senha. Compartilhe com segurança!</p>
+                
+                <div class="generated-link">
+                    <input type="text" id="generatedUrl" readonly>
+                    <button onclick="copyToClipboard()" class="btn-copy">
+                        📋 Copiar Link
+                    </button>
+                </div>
+                
+                <div class="preview-section">
+                    <a href="#" id="previewLink" target="_blank" class="btn-preview">
+                        🔍 Testar Link Encurtado
+                    </a>
+                </div>
+                
+                <div class="url-info">
+                    <p><strong>🔒 Status:</strong> Link protegido por senha</p>
+                    <p><strong>🛡️ Segurança:</strong> URL de destino oculta</p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>© 2024 - Encurtador de URLs com Senha | Feito com 💙</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
